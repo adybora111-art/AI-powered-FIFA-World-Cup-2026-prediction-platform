@@ -6,7 +6,7 @@ A full-stack AI-powered platform that predicts FIFA World Cup 2026 outcomes usin
 
 ## Overview
 
-WorldCupAI combines an ensemble of three machine learning models (Logistic Regression, Random Forest, and Gradient Boosting) to predict win probabilities for all 23 qualified nations in the 2026 World Cup. Predictions are explained using SHAP-style feature attribution rather than presented as a black box, and a Monte Carlo simulator runs thousands of virtual tournaments to generate confidence intervals on top of the point predictions.
+WorldCupAI combines an ensemble of three machine learning models (Logistic Regression, Random Forest, and Gradient Boosting) to predict win probabilities for all 48 qualified nations in the 2026 World Cup. Predictions are explained using SHAP-style feature attribution rather than presented as a black box, and a Monte Carlo simulator runs thousands of virtual tournaments to generate confidence intervals on top of the point predictions.
 
 ## Features
 
