@@ -93,7 +93,9 @@ cd artifacts/api-server
 $env:DATABASE_URL="your-postgres-connection-string"
 $env:PORT="5000"
 pnpm run dev
-
+# macOS / Linux
+export DATABASE_URL="your-postgres-connection-string"
+export PORT="5000"
 # Start the frontend (in another terminal)
 pnpm --filter @workspace/fifa-predictor run dev
 ```
