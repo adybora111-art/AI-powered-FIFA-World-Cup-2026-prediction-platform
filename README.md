@@ -59,7 +59,7 @@ FIFA-Winner-prediction/
 This is a pnpm workspace monorepo. The frontend and backend are independently deployable, communicating over a typed REST API with Zod-validated request and response schemas.
 
 ## The Model
-
+### Ensemble Model Weights
 Each team's win probability is produced by a weighted ensemble:
 
 | Model | Weight | Description |
