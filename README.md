@@ -101,6 +101,8 @@ pnpm --filter @workspace/fifa-predictor run dev
 ```
 
 The frontend runs at `http://localhost:5173` and proxies API requests to the backend at `http://localhost:5000`.
+# Configure DATABASE_URL before running the database migration.
+# Ensure your PostgreSQL database is accessible.
 
 ## Deployment
 
